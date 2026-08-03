@@ -1,0 +1,17 @@
+
+name: helloworld
+on:  workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu_latest
+    steps:
+      name: print a greeting
+      run: echo "hello,github actions!"
+
+      name: print multiple lines
+      run:
+        echo "this step runs several shell commands"
+        echo "todays's runner is baaaa"
+    
+    
