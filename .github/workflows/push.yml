@@ -1,0 +1,13 @@
+name: on-push
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: show what triggered this run
+        run: |
+          echo "blabla bla $GITHUB_EVENT_NAME"
+          echo "abcdefghijklmnopqrstuvxyz : $GITHUB_REF"
+        
